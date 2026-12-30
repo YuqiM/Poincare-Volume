@@ -1,0 +1,74 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+You measure a ball in a perfectly flat room. Nearly a third of its volume seems missing.
+
+00:00:07.000 --> 00:00:14.000
+Here's the trick. Walk straight up for one metre, and you're back where you started.
+
+00:00:14.000 --> 00:00:21.000
+Think of the floor and ceiling as the very same surface. Crossing one means entering through the other.
+
+00:00:21.000 --> 00:00:28.000
+How much space can you reach within one metre of the centre?
+
+00:00:28.000 --> 00:00:35.000
+Draw an ordinary ball first. Each horizontal slice is a disk.
+
+00:00:35.000 --> 00:00:42.000
+A slice near the top is smaller. Its area follows from the Pythagorean theorem.
+
+00:00:42.000 --> 00:00:49.000
+Count only the nearest copy of each point. That leaves a central slab, one metre thick.
+
+00:00:49.000 --> 00:00:56.000
+Integrate those disks. You keep eleven sixteenths of the volume of an ordinary ball.
+
+00:00:56.000 --> 00:01:03.000
+Try a smaller radius. Below half a metre, the whole ball fits.
+
+00:01:03.000 --> 00:01:10.000
+Now increase the radius. The short direction fills up, while the other two keep growing.
+
+00:01:10.000 --> 00:01:17.000
+At large scales, doubling the radius gives about four times the volume, instead of eight.
+
+00:01:17.000 --> 00:01:24.000
+The room still has three dimensions. Curvature alone missed a short loop.
+
+00:01:24.000 --> 00:01:31.000
+Magnify every length together. The fraction you kept stays exactly the same.
+
+00:01:31.000 --> 00:01:38.000
+That's why volume ratios are useful when geometers zoom in near a singularity.
+
+00:01:38.000 --> 00:01:45.000
+Under Ricci flow, the metric changes with curvature. A round sphere shrinks.
+
+00:01:45.000 --> 00:01:52.000
+Our flat room stays still. Shortening its loop would mean choosing a different starting metric.
+
+00:01:52.000 --> 00:01:59.000
+Perelman's theorem rules out local collapse at controlled scales near a finite singular time.
+
+00:01:59.000 --> 00:02:06.000
+That control helps produce meaningful limits. Understanding their shapes requires further theorems.
+
+00:02:06.000 --> 00:02:13.000
+A thin spherical neck can be cut across the middle, and the openings capped.
+
+00:02:13.000 --> 00:02:20.000
+The flow continues under strict controls. Surgery needs its own estimates.
+
+00:02:20.000 --> 00:02:27.000
+For a closed simply connected three dimensional manifold, this process ends in finite time.
+
+00:02:27.000 --> 00:02:34.000
+Trace the operations backwards. The possible pieces are spherical space forms and sphere times circle handles.
+
+00:02:34.000 --> 00:02:41.000
+If any piece had a loop that could not contract, that loop would survive the joining.
+
+00:02:41.000 --> 00:02:48.000
+Every piece is a sphere of dimension three. Their connected sum is also a sphere of dimension three.
+

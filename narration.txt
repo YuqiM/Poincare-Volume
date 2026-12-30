@@ -1,0 +1,24 @@
+You measure a ball in a perfectly flat room. Nearly a third of its volume seems missing.
+Here's the trick. Walk straight up for one metre, and you're back where you started.
+Think of the floor and ceiling as the very same surface. Crossing one means entering through the other.
+How much space can you reach within one metre of the centre?
+Draw an ordinary ball first. Each horizontal slice is a disk.
+A slice near the top is smaller. Its area follows from the Pythagorean theorem.
+Count only the nearest copy of each point. That leaves a central slab, one metre thick.
+Integrate those disks. You keep eleven sixteenths of the volume of an ordinary ball.
+Try a smaller radius. Below half a metre, the whole ball fits.
+Now increase the radius. The short direction fills up, while the other two keep growing.
+At large scales, doubling the radius gives about four times the volume, instead of eight.
+The room still has three dimensions. Curvature alone missed a short loop.
+Magnify every length together. The fraction you kept stays exactly the same.
+That's why volume ratios are useful when geometers zoom in near a singularity.
+Under Ricci flow, the metric changes with curvature. A round sphere shrinks.
+Our flat room stays still. Shortening its loop would mean choosing a different starting metric.
+Perelman's theorem rules out local collapse at controlled scales near a finite singular time.
+That control helps produce meaningful limits. Understanding their shapes requires further theorems.
+A thin spherical neck can be cut across the middle, and the openings capped.
+The flow continues under strict controls. Surgery needs its own estimates.
+For a closed simply connected three dimensional manifold, this process ends in finite time.
+Trace the operations backwards. The possible pieces are spherical space forms and sphere times circle handles.
+If any piece had a loop that could not contract, that loop would survive the joining.
+Every piece is a sphere of dimension three. Their connected sum is also a sphere of dimension three.
